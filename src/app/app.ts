@@ -1,12 +1,11 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { PianoComponent } from './piano/piano';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [PianoComponent],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('Piano-Angular_TS-WEB');
 }
